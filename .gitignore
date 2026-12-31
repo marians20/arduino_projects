@@ -45,3 +45,7 @@ _autosave-*.*
 *.exe
 *.out
 *.app
+
+# Third-party library clones (see bt_media_player/Install-Libs.ps1)
+bt_media_player/ESP32-A2DP/
+bt_media_player/arduino-audio-tools/
