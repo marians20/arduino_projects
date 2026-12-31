@@ -10,6 +10,8 @@ _autosave-*.*
 *.zip
 
 **/.vscode
+**/.pio
+**/.qode
 
 # Prerequisites
 *.d
